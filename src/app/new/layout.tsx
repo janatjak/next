@@ -48,7 +48,7 @@ const RootLayout: FC<PropsWithChildren> = ({ children }) => {
                             </nav>
                         </div>
                         <div className="flex shrink-0 border-t border-gray-200 p-4">
-                            <a href="/" className="group block w-full shrink-0">
+                            <Link href="/" className="group block w-full shrink-0">
                                 <div className="flex items-center">
                                     <div>
                                         <Image className="inline-block h-9 w-9 rounded-full" src={logo} alt="Logo" />
@@ -62,7 +62,7 @@ const RootLayout: FC<PropsWithChildren> = ({ children }) => {
                                         </p>
                                     </div>
                                 </div>
-                            </a>
+                            </Link>
                         </div>
                     </div>
                 </div>

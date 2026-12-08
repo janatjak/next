@@ -14,21 +14,21 @@
         "test": "next typegen && yarn tsc && biome format && biome lint"
     },
     "dependencies": {
-        "@sentry/nextjs": "^11.10.0",
+        "@sentry/nextjs": "^11.24.0",
         "@vercel/analytics": "^2.0.1",
-        "@vercel/speed-insights": "^2.0.0",
-        "next": "16.4.4",
+        "@vercel/speed-insights": "^2.1.1",
+        "next": "16.5.1",
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "swr": "^2.5.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.4",
-        "@tailwindcss/postcss": "^4.3.3",
-        "@types/react": "19.3.0",
-        "@vercel/node": "^29.0.1",
-        "postcss": "^8.5.32",
-        "tailwindcss": "^4.3.3",
+        "@biomejs/biome": "2.6.10",
+        "@tailwindcss/postcss": "^4.3.5",
+        "@types/react": "19.3.3",
+        "@vercel/node": "^37.0.0",
+        "postcss": "^8.5.34",
+        "tailwindcss": "^4.3.5",
         "typescript": "^7.0.2"
     },
     "volta": {
